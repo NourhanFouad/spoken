@@ -1,0 +1,116 @@
+{
+  "train_recordings": 2000,
+  "dev_recordings": 500,
+  "test_recordings": 500,
+  "train_speakers": [
+    "george",
+    "jackson",
+    "lucas",
+    "nicolas"
+  ],
+  "dev_speaker": "theo",
+  "test_speaker": "yweweler",
+  "chosen": "mlp_frames",
+  "results": {
+    "majority_class": {
+      "dev_accuracy": 0.1,
+      "test": {
+        "accuracy": 0.1,
+        "macro_f1": 0.0182,
+        "per_digit": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0,
+          "7": 0.0,
+          "8": 0.0,
+          "9": 0.0
+        }
+      },
+      "training_seconds": 0.0
+    },
+    "nearest_centroid": {
+      "dev_accuracy": 0.54,
+      "test": {
+        "accuracy": 0.394,
+        "macro_f1": 0.3803,
+        "per_digit": {
+          "0": 0.56,
+          "1": 0.7,
+          "2": 0.24,
+          "3": 0.52,
+          "4": 0.12,
+          "5": 0.4,
+          "6": 0.66,
+          "7": 0.44,
+          "8": 0.24,
+          "9": 0.06
+        }
+      },
+      "training_seconds": 0.0
+    },
+    "softmax_stats": {
+      "dev_accuracy": 0.574,
+      "test": {
+        "accuracy": 0.398,
+        "macro_f1": 0.375,
+        "per_digit": {
+          "0": 0.44,
+          "1": 0.72,
+          "2": 0.28,
+          "3": 0.7,
+          "4": 0.08,
+          "5": 0.44,
+          "6": 0.56,
+          "7": 0.44,
+          "8": 0.3,
+          "9": 0.02
+        }
+      },
+      "training_seconds": 0.1
+    },
+    "softmax_frames": {
+      "dev_accuracy": 0.504,
+      "test": {
+        "accuracy": 0.528,
+        "macro_f1": 0.519,
+        "per_digit": {
+          "0": 0.8,
+          "1": 0.82,
+          "2": 0.4,
+          "3": 0.5,
+          "4": 0.12,
+          "5": 0.86,
+          "6": 0.34,
+          "7": 0.42,
+          "8": 0.48,
+          "9": 0.54
+        }
+      },
+      "training_seconds": 0.2
+    },
+    "mlp_frames": {
+      "dev_accuracy": 0.592,
+      "test": {
+        "accuracy": 0.688,
+        "macro_f1": 0.6822,
+        "per_digit": {
+          "0": 0.94,
+          "1": 0.92,
+          "2": 0.62,
+          "3": 0.76,
+          "4": 0.34,
+          "5": 0.92,
+          "6": 0.48,
+          "7": 0.58,
+          "8": 0.6,
+          "9": 0.72
+        }
+      },
+      "training_seconds": 1.4
+    }
+  }
+}

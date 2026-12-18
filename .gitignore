@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/recordings/
+data/_unpack/
+data/*.zip
+data/features/
